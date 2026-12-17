@@ -1,3 +1,11 @@
+// Problem: Palindrome Number
+// Platform: LeetCode
+// Problem Number: 9
+// Topic: Mathematics
+// Difficulty: Easy
+// Approach: Mathematical Reversal
+// Time Complexity: O(log n)
+// Space Complexity: O(1)
 class Solution {
     public boolean isPalindrome(int x) {
         if(x<0){
