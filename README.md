@@ -16,6 +16,10 @@ My daily Data Structures and Algorithms practice.
 
 \- Smart Interviews
 
+\- HackerRank
+
+\- Code Forces
+
 
 
 \## Goal
